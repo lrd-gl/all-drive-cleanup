@@ -1,0 +1,4 @@
+interface:
+  display_name: "全盘清理助手"
+  short_description: "检查所有本地磁盘的空间占用，预览过期临时文件和缓存，确认后再清理"
+  default_prompt: "用 $all-drive-cleanup 检查所有本地盘，按盘列出空间占用和可清理项，先不删除。"
